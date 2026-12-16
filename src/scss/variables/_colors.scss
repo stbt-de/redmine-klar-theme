@@ -1,13 +1,6 @@
 // =============================================================================
-// Farbsystem
-// Neutrale Grauskala, Gelb als Markenakzent,
-// wenige Statusfarben. Komponenten verwenden die semantischen Token unten,
-// nie die Skalenwerte direkt.
+// Farbsystem (Light + Dark Mode über CSS Custom Properties)
 // =============================================================================
-
-// -----------------------------------------------------------------------------
-// Neutrale Skala (50–950)
-// -----------------------------------------------------------------------------
 
 $neutral0:   #ffffff !default;
 $neutral50:  #fafafa !default;
@@ -22,10 +15,6 @@ $neutral800: #262626 !default;
 $neutral900: #171717 !default;
 $neutral950: #0a0a0a !default;
 
-// -----------------------------------------------------------------------------
-// Gelb / Markenakzent (50–950), Basis #FCEA2B
-// -----------------------------------------------------------------------------
-
 $yellow50:  #fffef5 !default;
 $yellow100: #fffce0 !default;
 $yellow200: #fff9b9 !default;
@@ -34,10 +23,6 @@ $yellow400: #fff04d !default;
 $yellow500: #fcea2b !default;
 $yellow600: #e5d300 !default;
 $yellow700: #bfb000 !default;
-
-// -----------------------------------------------------------------------------
-// Statusfarben (Monitor) mit hellen Flächen- und dunklen Textvarianten
-// -----------------------------------------------------------------------------
 
 $statusSuccess:     #3a9d5c !default;
 $statusSuccessBg:   #eaf5ee !default;
@@ -59,42 +44,111 @@ $chartTeal:         #009689 !default;
 $chartTealBg:       #e6f4f2 !default;
 $chartTealText:     #00695f !default;
 
-// -----------------------------------------------------------------------------
-// Semantische Token
-// -----------------------------------------------------------------------------
+:root,
+[data-theme="light"] {
+  --bg-page:          #{$neutral0};
+  --bg-subtle:        #{$neutral50};
+  --bg-muted:         #{$neutral100};
+  --bg-card:          #{$neutral0};
+  --bg-inverse:       #{$neutral900};
 
-// Flächen
-$colorBgPage:      $neutral0 !default;
-$colorBgSubtle:    $neutral50 !default;
-$colorBgMuted:     $neutral100 !default;
-$colorBgCard:      $neutral0 !default;
-$colorBgInverse:   $neutral900 !default;
+  --text-primary:     #{$neutral950};
+  --text-secondary:   #{$neutral700};
+  --text-muted:       #{$neutral600};
+  --text-tertiary:    #{$neutral500};
+  --text-placeholder: #{$neutral400};
+  --text-inverse:     #{$neutral0};
 
-// Text
-$colorTextPrimary:     $neutral950 !default;
-$colorTextSecondary:   $neutral700 !default;
-$colorTextMuted:       $neutral600 !default;
-$colorTextTertiary:    $neutral500 !default;
-$colorTextPlaceholder: $neutral400 !default;
-$colorTextInverse:     $neutral0 !default;
+  --border:           #{$neutral200};
+  --border-strong:    #{$neutral300};
 
-// Linien
-$colorBorder:       $neutral200 !default;
-$colorBorderStrong: $neutral300 !default;
+  --hover-bg:         #{$neutral100};
+  --active-bg:        #{$neutral200};
+  --focus-ring:       #{$neutral400};
+  --selected-bg:      #{$yellow100};
 
-// Interaktion
-$colorHoverBg:    $neutral100 !default;
-$colorActiveBg:   $neutral200 !default;
-$colorFocusRing:  $neutral400 !default;
-$colorSelectedBg: $yellow100 !default;
+  --accent:           #{$yellow500};
+  --accent-bg:        #{$yellow100};
+  --highlight:        #{$yellow200};
 
-// Akzent
-$colorAccent:     $yellow500 !default;
-$colorAccentBg:   $yellow100 !default;
-$colorHighlight:  $yellow200 !default;
+  --status-error-bg:  #{$statusErrorBg};
+  --status-error-txt: #{$statusErrorText};
+  --status-warn-bg:   #{$statusWarningBg};
+  --status-warn-txt:  #{$statusWarningText};
+  --status-ok-bg:     #{$statusSuccessBg};
+  --status-ok-txt:    #{$statusSuccessText};
+  --status-info-bg:   #{$statusInfoBg};
+  --status-info-txt:  #{$statusInfoText};
+  --teal-bg:          #{$chartTealBg};
+  --teal-txt:         #{$chartTealText};
+}
 
-// Links
-$colorLink:      $neutral950 !default;
-$colorLinkHover: $neutral950 !default;
-$colorLinkMuted: $neutral500 !default;
-$colorLinkNew:   $statusErrorText !default;
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  --bg-page:          #111113;
+  --bg-subtle:        #18181b;
+  --bg-muted:         #202024;
+  --bg-card:          #161618;
+  --bg-inverse:       #f4f4f5;
+
+  --text-primary:     #f4f4f5;
+  --text-secondary:   #d4d4d8;
+  --text-muted:       #a1a1aa;
+  --text-tertiary:    #71717a;
+  --text-placeholder: #52525b;
+  --text-inverse:     #111113;
+
+  --border:           #27272a;
+  --border-strong:    #3f3f46;
+
+  --hover-bg:         #222226;
+  --active-bg:        #2e2e34;
+  --focus-ring:       #52525b;
+  --selected-bg:      rgba(252, 234, 43, 0.14);
+
+  --accent:           #fcea2b;
+  --accent-bg:        rgba(252, 234, 43, 0.14);
+  --highlight:        rgba(252, 234, 43, 0.22);
+
+  --status-error-bg:  rgba(245, 74, 0, 0.16);
+  --status-error-txt: #fb923c;
+  --status-warn-bg:   rgba(255, 185, 0, 0.16);
+  --status-warn-txt:  #facc15;
+  --status-ok-bg:     rgba(58, 157, 92, 0.18);
+  --status-ok-txt:    #4ade80;
+  --status-info-bg:   rgba(16, 78, 100, 0.25);
+  --status-info-txt:  #38bdf8;
+  --teal-bg:          rgba(0, 150, 137, 0.2);
+  --teal-txt:         #2dd4bf;
+}
+
+$colorBgPage:      var(--bg-page) !default;
+$colorBgSubtle:    var(--bg-subtle) !default;
+$colorBgMuted:     var(--bg-muted) !default;
+$colorBgCard:      var(--bg-card) !default;
+$colorBgInverse:   var(--bg-inverse) !default;
+
+$colorTextPrimary:     var(--text-primary) !default;
+$colorTextSecondary:   var(--text-secondary) !default;
+$colorTextMuted:       var(--text-muted) !default;
+$colorTextTertiary:    var(--text-tertiary) !default;
+$colorTextPlaceholder: var(--text-placeholder) !default;
+$colorTextInverse:     var(--text-inverse) !default;
+
+$colorBorder:       var(--border) !default;
+$colorBorderStrong: var(--border-strong) !default;
+
+$colorHoverBg:    var(--hover-bg) !default;
+$colorActiveBg:   var(--active-bg) !default;
+$colorFocusRing:  var(--focus-ring) !default;
+$colorSelectedBg: var(--selected-bg) !default;
+
+$colorAccent:     var(--accent) !default;
+$colorAccentBg:   var(--accent-bg) !default;
+$colorHighlight:  var(--highlight) !default;
+
+$colorLink:      var(--text-primary) !default;
+$colorLinkHover: var(--text-primary) !default;
+$colorLinkMuted: var(--text-tertiary) !default;
+$colorLinkNew:   var(--status-error-txt) !default;

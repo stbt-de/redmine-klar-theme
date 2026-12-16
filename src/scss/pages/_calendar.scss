@@ -119,3 +119,22 @@ div.tooltip:hover span.tip {
 .tooltip span.tip a {
   color: $colorTextPrimary !important;
 }
+
+.cal .calbody,
+.cal .calbody.this-month {
+  background-color: $colorBgCard;
+}
+
+.cal .calbody.other-month,
+.cal .calbody.nwday:not(.other-month) {
+  background-color: $colorBgSubtle;
+}
+
+.cal .calbody.today,
+.cal .calbody.this-month.today {
+  background: $colorAccentBg;
+
+  .day-value {
+    color: $colorTextInverse;
+  }
+}

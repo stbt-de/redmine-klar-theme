@@ -361,3 +361,9 @@ div.fileover,
 p.custom-field-filedroplistner.fileover {
   background-color: $colorAccentBg;
 }
+
+select[multiple],
+select[multiple="multiple"] {
+  background-color: $colorBgCard;
+  color: $colorTextPrimary;
+}

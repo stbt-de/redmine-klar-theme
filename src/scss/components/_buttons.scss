@@ -134,3 +134,7 @@ button.icon-only {
     border-color: transparent;
   }
 }
+
+input[type="file"] {
+  color: $colorTextMuted;
+}

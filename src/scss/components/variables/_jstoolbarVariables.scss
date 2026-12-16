@@ -2,7 +2,7 @@
 
 $editorBorder:            $colorBorder !default;
 // Fokus wie bei Eingabefeldern: nach innen, nichts ragt nach außen
-$editorFocusBorder:       $neutral700 !default;
+$editorFocusBorder:       $colorTextSecondary !default;
 $editorFocusShadow:       inset 0 0 0 $borderWidth $editorFocusBorder !default;
 $editorRadius:            $radiusMd !default;
 $editorToolbarBackground: $colorBgSubtle !default;

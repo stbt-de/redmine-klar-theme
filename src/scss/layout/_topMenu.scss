@@ -121,3 +121,27 @@
     }
   }
 }
+
+#top-menu #account,
+#top-menu .account-menu {
+  display: inline-flex;
+  align-items: center;
+  gap: $spaceXxs;
+}
+
+#klar-theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: $radiusBase;
+  color: inherit;
+  flex-shrink: 0;
+  cursor: pointer;
+
+  &:hover {
+    background-color: $colorHoverBg;
+    text-decoration: none;
+  }
+}

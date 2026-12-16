@@ -26,6 +26,7 @@ import { collapseQueryFilters } from './queryFilters.js';
 import { enhanceIssueListMobile } from './issueListMobile.js';
 import { labelMyPageAddBlock } from './myPageAddBlock.js';
 import { enhanceDialogs } from './dialogs.js';
+import { initDarkMode } from './darkMode.js';
 
 function init() {
   insertHeaderLogo();
@@ -36,6 +37,7 @@ function init() {
   enhanceIssueListMobile();
   labelMyPageAddBlock();
   enhanceDialogs();
+  initDarkMode();
 }
 
 // Logo stellt das Theme selbst dar (Plugin redmine_branding fügt dann keins ein)

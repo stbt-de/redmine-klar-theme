@@ -537,7 +537,7 @@ div#sticky-issue-header {
   min-height: $issueStickyHeaderHeight;
   padding: $spaceXs $spaceXl;
   font-size: $fontSizeSm;
-  background-color: rgba($colorBgCard, 0.96);
+  background-color: color-mix(in srgb, var(--bg-card) 96%, transparent);
   border-bottom: $borderWidth solid $colorBorder;
   box-shadow: $shadowMd;
   backdrop-filter: blur(6px);

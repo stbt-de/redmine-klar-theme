@@ -1,22 +1,92 @@
 @import url("../../gantt.css");
+:root,
+[data-theme=light] {
+  --bg-page: #ffffff;
+  --bg-subtle: #fafafa;
+  --bg-muted: #f5f5f5;
+  --bg-card: #ffffff;
+  --bg-inverse: #171717;
+  --text-primary: #0a0a0a;
+  --text-secondary: #404040;
+  --text-muted: #585858;
+  --text-tertiary: #737373;
+  --text-placeholder: #a1a1a1;
+  --text-inverse: #ffffff;
+  --border: #e5e5e5;
+  --border-strong: #d4d4d4;
+  --hover-bg: #f5f5f5;
+  --active-bg: #e5e5e5;
+  --focus-ring: #a1a1a1;
+  --selected-bg: #fffce0;
+  --accent: #fcea2b;
+  --accent-bg: #fffce0;
+  --highlight: #fff9b9;
+  --status-error-bg: #fef0ea;
+  --status-error-txt: #b23600;
+  --status-warn-bg: #fff6db;
+  --status-warn-txt: #8a6100;
+  --status-ok-bg: #eaf5ee;
+  --status-ok-txt: #24693c;
+  --status-info-bg: #e8f1f4;
+  --status-info-txt: #104e64;
+  --teal-bg: #e6f4f2;
+  --teal-txt: #00695f;
+}
+
+[data-theme=dark] {
+  color-scheme: dark;
+  --bg-page: #111113;
+  --bg-subtle: #18181b;
+  --bg-muted: #202024;
+  --bg-card: #161618;
+  --bg-inverse: #f4f4f5;
+  --text-primary: #f4f4f5;
+  --text-secondary: #d4d4d8;
+  --text-muted: #a1a1aa;
+  --text-tertiary: #71717a;
+  --text-placeholder: #52525b;
+  --text-inverse: #111113;
+  --border: #27272a;
+  --border-strong: #3f3f46;
+  --hover-bg: #222226;
+  --active-bg: #2e2e34;
+  --focus-ring: #52525b;
+  --selected-bg: rgba(252, 234, 43, 0.14);
+  --accent: #fcea2b;
+  --accent-bg: rgba(252, 234, 43, 0.14);
+  --highlight: rgba(252, 234, 43, 0.22);
+  --status-error-bg: rgba(245, 74, 0, 0.16);
+  --status-error-txt: #fb923c;
+  --status-warn-bg: rgba(255, 185, 0, 0.16);
+  --status-warn-txt: #facc15;
+  --status-ok-bg: rgba(58, 157, 92, 0.18);
+  --status-ok-txt: #4ade80;
+  --status-info-bg: rgba(16, 78, 100, 0.25);
+  --status-info-txt: #38bdf8;
+  --teal-bg: rgba(0, 150, 137, 0.2);
+  --teal-txt: #2dd4bf;
+}
+
 .gantt_hdr {
-  border-color: #e5e5e5;
-  color: #585858;
+  background-color: var(--bg-card);
+  border-color: var(--border);
+  color: var(--text-muted);
 }
 
 #gantt_area .gantt_hdr,
 .gantt_subjects_container:not(.draw_selected_columns) .gantt_hdr,
 .last_gantt_selected_column .gantt_hdr {
-  border-color: #e5e5e5;
+  background-color: var(--bg-card);
+  border-color: var(--border);
 }
 
 .gantt_hdr.nwday {
-  color: #a1a1a1;
-  background-color: #fafafa;
+  color: var(--text-placeholder);
+  background-color: var(--bg-subtle);
 }
 
 .gantt_subjects div.issue-subject:hover {
-  background-color: #fafafa;
+  background-color: var(--bg-subtle);
 }
 
 .task_todo {
@@ -46,7 +116,7 @@
 }
 
 .task.label {
-  color: #737373;
+  color: var(--text-tertiary);
 }
 
 .version.task_todo,
@@ -68,6 +138,6 @@
 }
 
 #today_line {
-  border-inline-start-color: #171717 !important;
+  border-inline-start-color: var(--text-primary) !important;
   border-inline-start-style: solid !important;
 }
