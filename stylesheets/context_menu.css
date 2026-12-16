@@ -1,10 +1,78 @@
 @import url("../../context_menu.css");
+:root,
+[data-theme=light] {
+  --bg-page: #ffffff;
+  --bg-subtle: #fafafa;
+  --bg-muted: #f5f5f5;
+  --bg-card: #ffffff;
+  --bg-inverse: #171717;
+  --text-primary: #0a0a0a;
+  --text-secondary: #404040;
+  --text-muted: #585858;
+  --text-tertiary: #737373;
+  --text-placeholder: #a1a1a1;
+  --text-inverse: #ffffff;
+  --border: #e5e5e5;
+  --border-strong: #d4d4d4;
+  --hover-bg: #f5f5f5;
+  --active-bg: #e5e5e5;
+  --focus-ring: #a1a1a1;
+  --selected-bg: #fffce0;
+  --accent: #fcea2b;
+  --accent-bg: #fffce0;
+  --highlight: #fff9b9;
+  --status-error-bg: #fef0ea;
+  --status-error-txt: #b23600;
+  --status-warn-bg: #fff6db;
+  --status-warn-txt: #8a6100;
+  --status-ok-bg: #eaf5ee;
+  --status-ok-txt: #24693c;
+  --status-info-bg: #e8f1f4;
+  --status-info-txt: #104e64;
+  --teal-bg: #e6f4f2;
+  --teal-txt: #00695f;
+}
+
+[data-theme=dark] {
+  color-scheme: dark;
+  --bg-page: #111113;
+  --bg-subtle: #18181b;
+  --bg-muted: #202024;
+  --bg-card: #161618;
+  --bg-inverse: #f4f4f5;
+  --text-primary: #f4f4f5;
+  --text-secondary: #d4d4d8;
+  --text-muted: #a1a1aa;
+  --text-tertiary: #71717a;
+  --text-placeholder: #52525b;
+  --text-inverse: #111113;
+  --border: #27272a;
+  --border-strong: #3f3f46;
+  --hover-bg: #222226;
+  --active-bg: #2e2e34;
+  --focus-ring: #52525b;
+  --selected-bg: rgba(252, 234, 43, 0.14);
+  --accent: #fcea2b;
+  --accent-bg: rgba(252, 234, 43, 0.14);
+  --highlight: rgba(252, 234, 43, 0.22);
+  --status-error-bg: rgba(245, 74, 0, 0.16);
+  --status-error-txt: #fb923c;
+  --status-warn-bg: rgba(255, 185, 0, 0.16);
+  --status-warn-txt: #facc15;
+  --status-ok-bg: rgba(58, 157, 92, 0.18);
+  --status-ok-txt: #4ade80;
+  --status-info-bg: rgba(16, 78, 100, 0.25);
+  --status-info-txt: #38bdf8;
+  --teal-bg: rgba(0, 150, 137, 0.2);
+  --teal-txt: #2dd4bf;
+}
+
 #context-menu {
   font-size: 0.8125rem;
 }
 #context-menu ul {
-  background-color: #ffffff;
-  border: 1px solid #e5e5e5;
+  background-color: var(--bg-card);
+  border: 1px solid var(--border);
   border-radius: 10px;
   box-shadow: 0 12px 32px rgba(10, 10, 10, 0.12), 0 2px 6px rgba(10, 10, 10, 0.06);
   width: 230px;
@@ -16,21 +84,21 @@
   border-radius: 6px;
 }
 #context-menu li:hover {
-  background-color: #f5f5f5;
+  background-color: var(--hover-bg);
   border: 0;
   border-radius: 6px;
 }
 #context-menu a {
   padding: 6px 8px;
   border-radius: 6px;
-  color: #0a0a0a;
+  color: var(--text-primary);
 }
 #context-menu a:hover {
-  color: #0a0a0a;
+  color: var(--text-primary);
 }
 #context-menu a.disabled,
 #context-menu a.disabled:hover {
-  color: #a1a1a1;
+  color: var(--text-placeholder);
 }
 #context-menu li.folder ul,
 #context-menu li.folder > ul {
@@ -47,17 +115,17 @@
 
 .context-menu-selection,
 .context-menu-selection:hover {
-  color: #0a0a0a !important;
-  background-color: #fffce0 !important;
+  color: var(--text-primary) !important;
+  background-color: var(--selected-bg) !important;
 }
 
 .context-menu-selection a,
 .context-menu-selection a:hover {
-  color: #0a0a0a !important;
+  color: var(--text-primary) !important;
 }
 
 .context-menu-selection svg.icon-svg {
-  stroke: #585858 !important;
+  stroke: var(--text-muted) !important;
 }
 
 div#gantt_area .context-menu-selection,
@@ -66,5 +134,5 @@ div#gantt_area .context-menu-selection:hover {
 }
 
 div#gantt_area .context-menu-selection a {
-  color: #0a0a0a !important;
+  color: var(--text-primary) !important;
 }

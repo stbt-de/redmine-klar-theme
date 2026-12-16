@@ -8,8 +8,8 @@ $buttonFontWeight:      $fontWeightMedium !default;
 
 // Primär: Absenden, Speichern, Anlegen
 $buttonPrimaryColor:           $colorTextInverse !default;
-$buttonPrimaryBackground:      $neutral900 !default;
-$buttonPrimaryHoverBackground: $neutral700 !default;
+$buttonPrimaryBackground:      $colorBgInverse !default;
+$buttonPrimaryHoverBackground: $colorTextSecondary !default;
 
 // Sekundär: alle übrigen Buttons
 $buttonSecondaryColor:            $colorTextSecondary !default;

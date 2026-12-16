@@ -5,13 +5,13 @@ $formControlPaddingX:     $spaceSm * 0.8 !default;
 $formControlRadius:       $radiusBase !default;
 $formControlBorder:       $colorBorder !default;
 $formControlHoverBorder:  $colorBorderStrong !default;
-$formControlFocusBorder:  $neutral700 !default;
+$formControlFocusBorder:  $colorTextSecondary !default;
 // Fokus nach innen: Rahmen wirkt doppelt so stark, nichts ragt nach außen
 // (ein äußerer Ring wurde in vollbreiten Feldern abgeschnitten)
 $formControlFocusShadow:  inset 0 0 0 $borderWidth $formControlFocusBorder !default;
 $formControlDisabledBg:   $colorBgMuted !default;
 $formPlaceholderColor:    $colorTextPlaceholder !default;
-$formCheckAccent:         $neutral900 !default;
+$formCheckAccent:         $colorBgInverse !default;
 $formCheckSize:           16px !default;
 $formCheckRadius:         4px !default;
 $formCheckBorder:         $colorBorderStrong !default;

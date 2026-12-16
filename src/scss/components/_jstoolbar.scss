@@ -403,3 +403,12 @@
     flex-shrink: 0;
   }
 }
+
+[data-theme="dark"] .jstElements button {
+  filter: invert(0.88);
+  opacity: 0.85;
+
+  &:hover {
+    opacity: 1;
+  }
+}

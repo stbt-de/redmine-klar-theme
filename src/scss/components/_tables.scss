@@ -348,3 +348,24 @@ table td {
 .autoscroll {
   margin-bottom: $spaceMd;
 }
+
+table.list tbody tr:nth-child(odd),
+table.list tbody tr:nth-child(even),
+table.list tbody tr.odd,
+table.list tbody tr.even {
+  background-color: $colorBgCard;
+
+  &:hover {
+    background-color: $tableRowHoverBackground;
+  }
+}
+
+table.list tbody tr:nth-child(odd) > td,
+table.list tbody tr:nth-child(even) > td {
+  background-color: $colorBgCard;
+}
+
+table.list tbody tr:nth-child(odd):hover > td,
+table.list tbody tr:nth-child(even):hover > td {
+  background-color: $tableRowHoverBackground;
+}

@@ -406,3 +406,20 @@ fieldset#date-range {
     width: 100%;
   }
 }
+
+#query_form_with_buttons .buttons a.icon.icon-checked,
+p.buttons a.icon.icon-checked,
+.buttons a.icon.icon-checked {
+  color: $colorTextInverse;
+  background-color: $colorBgInverse;
+  border-color: $colorBgInverse;
+
+  svg.icon-svg {
+    stroke: $colorTextInverse;
+  }
+
+  &:hover {
+    color: $colorTextInverse;
+    background-color: $colorTextSecondary;
+  }
+}

@@ -8,7 +8,9 @@
 @use "variables/layoutVariables" as *;
 @use "variables/sidebarVariables" as *;
 
-#wrapper {
+#wrapper,
+#main,
+#content {
   background: $colorBgPage;
 }
 

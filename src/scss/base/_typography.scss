@@ -8,7 +8,7 @@
   --fonts-main: #{$fontFamilyBase};
 
   // Redmine 7: zentrale Farbvariablen mit Theme-Token belegen
-  --color-current-marker: #{$neutral900};
+  --color-current-marker: var(--text-primary);
   --color-header-background: #{$colorBgCard};
   --color-top-menu-background: #{$colorBgCard};
 }

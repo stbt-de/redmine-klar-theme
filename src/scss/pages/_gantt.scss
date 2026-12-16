@@ -7,6 +7,7 @@
 @use "../variables" as *;
 
 .gantt_hdr {
+  background-color: $colorBgCard;
   border-color: $colorBorder;
   color: $colorTextMuted;
 }
@@ -14,6 +15,7 @@
 #gantt_area .gantt_hdr,
 .gantt_subjects_container:not(.draw_selected_columns) .gantt_hdr,
 .last_gantt_selected_column .gantt_hdr {
+  background-color: $colorBgCard;
   border-color: $colorBorder;
 }
 
@@ -79,6 +81,6 @@
 // Heute-Linie (Inline-Stil von Redmine: 1px dashed red) wie im Monitor:
 // dunkel und durchgezogen
 #today_line {
-  border-inline-start-color: $neutral900 !important;
+  border-inline-start-color: $colorTextPrimary !important;
   border-inline-start-style: solid !important;
 }
