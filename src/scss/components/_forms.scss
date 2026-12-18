@@ -386,3 +386,9 @@ select[multiple="multiple"] {
     color: inherit;
   }
 }
+
+[data-theme="dark"] #document-list .document-group h3,
+[data-theme="dark"] h3.group-name {
+  background-color: $colorBgMuted;
+  color: $colorTextPrimary;
+}

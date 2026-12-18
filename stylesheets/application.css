@@ -1483,6 +1483,12 @@ select[multiple=multiple] {
   color: inherit;
 }
 
+[data-theme=dark] #document-list .document-group h3,
+[data-theme=dark] h3.group-name {
+  background-color: var(--bg-muted);
+  color: var(--text-primary);
+}
+
 table.list,
 .table-list {
   font-size: 0.8125rem;
