@@ -1466,6 +1466,23 @@ select[multiple=multiple] {
   color: var(--text-primary);
 }
 
+[data-theme=dark] input[type=checkbox]:checked {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23111113' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5l10 -10'/%3E%3C/svg%3E");
+}
+
+[data-theme=dark] input[type=radio]:checked {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='5' fill='%23111113'/%3E%3C/svg%3E");
+}
+
+[data-theme=dark] :is(.ui-tooltip, [role=tooltip], div.tooltip span.tip) {
+  background-color: var(--bg-muted);
+  color: var(--text-primary);
+  border: 1px solid var(--border-strong);
+}
+[data-theme=dark] :is(.ui-tooltip, [role=tooltip], div.tooltip span.tip) * {
+  color: inherit;
+}
+
 table.list,
 .table-list {
   font-size: 0.8125rem;
